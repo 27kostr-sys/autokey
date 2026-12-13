@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "AutoKey",
+    "slug": "autokey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f1115",
+    "ios": {
+      "bundleIdentifier": "com.lockedinlocksmiths.autokey",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.lockedinlocksmiths.autokey",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "AutoKey uses the camera to scan VIN barcodes."
+        }
+      ]
+    ]
+  }
+}
